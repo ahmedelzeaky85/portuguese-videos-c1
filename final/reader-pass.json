@@ -1,0 +1,43 @@
+{
+ "exam": "pt-c1-final",
+ "readerPass": "by reading, not by string comparison, as main asked on 18:38 and 19:20",
+ "translate": {
+  "read": 90,
+  "failed": 1,
+  "failedIds": [
+   "pt-c1-day06-q01"
+  ],
+  "reason": "its distractor «غير أن المواعيد المتفق عليها لم تُنفَّذ» honestly translates the prompt, because day 6 ships every line twice (formal and spoken). Fixed by a TWIN map in the builder: a line's twin can never be a distractor and two twins never sit in one item. Day-6 items re-read after the fix.",
+  "reReadAfterRngShift": [
+   "pt-c1-day08-q01",
+   "pt-c1-day08-q02"
+  ]
+ },
+ "cloze": {
+  "read": 60,
+  "failed": 9,
+  "failedIds": [
+   "pt-c1-day07-q05",
+   "pt-c1-day15-q04",
+   "pt-c1-day16-q04",
+   "pt-c1-day16-q05",
+   "pt-c1-day21-q05",
+   "pt-c1-day24-q05",
+   "pt-c1-day25-q05",
+   "pt-c1-day27-q04",
+   "pt-c1-day27-q05"
+  ],
+  "reason": "each had a distractor that could honestly fill the blank (e.g. «Aceito» beside «Concordo», «decide» beside «responde», «tarefa» beside «semana»). Fixed by moving the blank to another word of the same shipped sentence where the same-day alternatives cannot sit. No word was invented.",
+  "mechanicalCheck": "0 cloze items where a distractor also completes a shipped sentence"
+ },
+ "droppedItems": 0,
+ "inventedItems": 0,
+ "validator": "check_exam_c1.py (check_exam.py with the B2 own-day-distractor rule disabled, because the C1 shape asks for same-day distractors): EXAM PASS, index-correct 150/150",
+ "totals": {
+  "items": 150,
+  "days": 30,
+  "translate": 90,
+  "cloze": 60,
+  "perDay": 5
+ }
+}
